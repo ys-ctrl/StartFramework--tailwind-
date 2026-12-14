@@ -1,0 +1,20 @@
+.inputs{
+    border: none;
+    border-bottom: 1px solid gray;
+    border-radius: 0.5rem;
+    outline: 0;
+    box-shadow: none;
+    width: 75%;
+    padding: 0.5rem;
+    margin: 1.5rem;
+}
+.butnStyle{
+    border: none;
+    border-radius: 0.5rem;
+    padding: 0.5rem;
+    background-color: #1abc9c;
+    color: white;
+}
+.butnStyle:hover{
+    background-color: #1e927b;
+}

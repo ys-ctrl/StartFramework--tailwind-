@@ -1,0 +1,32 @@
+@import "tailwindcss";
+:root {
+
+
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 16px/145% var(--sans);
+  letter-spacing: 0.4px;
+}
+html,
+body {
+  overscroll-behavior-y: none;
+  height: auto;
+  min-height: 100%;
+}
+h1,
+h2 {
+  font-family: var(--heading);
+  font-weight: 700;
+  color: var(--text-h);
+}
+p {
+  margin: 0;
+}
+.starLine{
+ width: 6rem;
+ height: 0.2rem;
+ background-color: white;
+ margin: 1rem;
+}
